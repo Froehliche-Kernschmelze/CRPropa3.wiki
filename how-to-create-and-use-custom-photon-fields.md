@@ -13,7 +13,7 @@ A photon field may
 
 **Photon Fields: Definitions and Connections**
 
-A photon field in CRPropa is represented by a file that encodes the differential photon field density ρ given in 1/eVcm^3 in dependence of the photon energy ε in eV and redshift z. The photon field file has to meet a specific format to be understood by CRPropa's modules:
+A photon field in CRPropa is represented by a file that encodes the differential photon field density ρ given in 1/eVcm^3 in dependence of the photon energy ε in eV and redshift z. The differential energy density is equal to the photon field's energy density (given in energy per volume) divided by the square of the photon energy, i.e. `ρ = energy density / energy^2`. The photon field file has to meet a specific format to be understood by CRPropa's modules:
 
 * line 1:   n photon energies of the field where it is defined, in ascending order: ε1, ε2, ..., εn
 * line 2:   m redshift values where the photon field is defined, in ascending order: z1, z2, ..., zm
